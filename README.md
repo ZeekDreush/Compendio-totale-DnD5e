@@ -18,7 +18,8 @@ pensato per essere consultato durante le sessioni di gioco.
 - Creatore Homebrew, copia rapida delle regole per Discord/Roll20/Foundry
 
 ## Uso
-Apri `index.html` in un browser. Nessuna installazione né connessione richiesta.
+Scarica e apri `index.html` in un browser. Nessuna installazione né connessione richiesta.
+In alternativa apri direttamente https://zeekdreush.github.io/Compendio-totale-DnD5e/
 
 ## Note sui contenuti
 Alcune voci (backgrounds, talenti e condizioni non presenti nel PDF SRD)
